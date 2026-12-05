@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>http://vfvw.loc.cc/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>http://vfvw.loc.cc/categories/ai.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>http://vfvw.loc.cc/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>http://vfvw.loc.cc/categories/ai.html</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/frontier.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/nomad.html</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/fusion.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>http://vfvw.loc.cc/categories/stocks.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>http://vfvw.loc.cc/categories/life.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>http://vfvw.loc.cc/categories/stocks.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>http://vfvw.loc.cc/categories/life.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/space.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/robotics.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>http://vfvw.loc.cc/categories/gene.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -167,4 +167,9 @@
 <url><loc>http://vfvw.loc.cc/posts/997.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>http://vfvw.loc.cc/posts/999.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>http://vfvw.loc.cc/posts/1017.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>http://vfvw.loc.cc/posts/1019.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>http://vfvw.loc.cc/posts/1494.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>http://vfvw.loc.cc/posts/1507.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>http://vfvw.loc.cc/posts/1021.html</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>http://vfvw.loc.cc/posts/1030.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
