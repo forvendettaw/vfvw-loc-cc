@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="canvas:width" content="1440">
+<meta name="canvas:height" content="1080">
+<meta name="renderer" content="webkit">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<title>24,252 字节的操作系统：开机直接变成 AI 聊天机器人 — VFVW · 前沿 X 文</title>
+<meta name="description" content="一位开发者写出了一个 24,252 字节的操作系统：开机之后不进入桌面，不加载任何系统界面，直接变成一个 AI 聊天机器人。 这件事的反常之处在于，我们平时和 AI 对话，模型总是跑在一层完整的操作系统之上——Linux 或者 Windows 在底下管好硬件、内存和一切杂事，上面的程序才转得起来。">
+<meta name="keywords" content="AI,机器人,开源模型">
+<link rel="canonical" href="http://vfvw.loc.cc/posts/1074.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VFVW · 前沿 X 文">
+<meta property="og:title" content="24,252 字节的操作系统：开机直接变成 AI 聊天机器人 — VFVW · 前沿 X 文">
+<meta property="og:description" content="一位开发者写出了一个 24,252 字节的操作系统：开机之后不进入桌面，不加载任何系统界面，直接变成一个 AI 聊天机器人。 这件事的反常之处在于，我们平时和 AI 对话，模型总是跑在一层完整的操作系统之上——Linux 或者 Windows 在底下管好硬件、内存和一切杂事，上面的程序才转得起来。">
+<meta property="og:url" content="http://vfvw.loc.cc/posts/1074.html">
+
+<meta property="article:published_time" content="2026-12-07T07:01:03+08:00"><meta property="article:author" content="https://x.com/protonpoker">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="24,252 字节的操作系统：开机直接变成 AI 聊天机器人 — VFVW · 前沿 X 文">
+<meta name="twitter:description" content="一位开发者写出了一个 24,252 字节的操作系统：开机之后不进入桌面，不加载任何系统界面，直接变成一个 AI 聊天机器人。 这件事的反常之处在于，我们平时和 AI 对话，模型总是跑在一层完整的操作系统之上——Linux 或者 Windows 在底下管好硬件、内存和一切杂事，上面的程序才转得起来。">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "24,252 字节的操作系统：开机直接变成 AI 聊天机器人", "description": "一位开发者写出了一个 24,252 字节的操作系统：开机之后不进入桌面，不加载任何系统界面，直接变成一个 AI 聊天机器人。 这件事的反常之处在于，我们平时和 AI 对话，模型总是跑在一层完整的操作系统之上——Linux 或者 Windows 在底下管好硬件、内存和一切杂事，上面的程序才转得起来。", "inLanguage": "zh-CN", "datePublished": "2026-12-07T07:01:03+08:00", "dateModified": "2026-12-07T07:01:03+08:00", "author": {"@type": "Person", "name": "@protonpoker", "url": "https://x.com/protonpoker"}, "publisher": {"@type": "Organization", "name": "VFVW", "url": "http://vfvw.loc.cc/", "logo": {"@type": "ImageObject", "url": "http://vfvw.loc.cc/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "http://vfvw.loc.cc/posts/1074.html"}, "articleSection": "AI"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "http://vfvw.loc.cc/"}, {"@type": "ListItem", "position": 2, "name": "AI", "item": "http://vfvw.loc.cc/categories/ai.html"}, {"@type": "ListItem", "position": 3, "name": "24,252 字节的操作系统：开机直接变成 AI 聊天机器人", "item": "http://vfvw.loc.cc/posts/1074.html"}]}]</script>
+</head>
+<body>
+<svg hidden aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+<symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.3A8.5 8.5 0 0 1 10.7 3.5a8.5 8.5 0 1 0 9.8 9.8Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</defs></svg>
+<header class="site-header" data-component="UtilityNavigation">
+  <div class="shell topbar">
+    <a class="micro-brand" href="/" aria-label="VFVW · 前沿 X 文首页"><b>VFVW</b><span>独立思考，持续复利。</span></a>
+    <nav class="topnav" aria-label="主要导航">
+      <a href="/#archive">文章归档</a>
+      <a href="/#categories" class="topic-link">研究主题</a>
+      <a class="author-nav" href="https://x.com/protonpoker" target="_blank" rel="noopener noreferrer">@protonpoker <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-up-right"/></svg></a>
+      <div class="nav-tools">
+        <a class="icon-button" id="search-trigger" href="/#archive" aria-label="搜索文章" aria-keyshortcuts="/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></a>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换为夜间阅读" title="切换为夜间阅读" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg></button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="reader-page reader-brief" id="reader-top" data-component="reader-page" tabindex="-1">
+<article id="reading-article" data-component="reader-article" aria-labelledby="reader-title">
+<header class="reader-head" data-component="reader-head">
+<a class="reader-back" href="/" aria-label="返回全部文章">← 全部文章</a>
+<div class="reader-kicker">前沿 X 文 <span aria-hidden="true">/</span> AI</div>
+<h1 class="reader-title" id="reader-title">24,252 字节的操作系统：开机直接变成 AI 聊天机器人</h1>
+<div class="reader-byline"><a href="https://x.com/protonpoker" rel="noopener">@protonpoker</a><div class="meta-row"><a class="cat" href="/categories/ai.html">AI</a><span>2026年12月7日</span><span>约 2 分钟</span></div></div>
+</header>
+
+
+<div class="reader-progress-track" data-component="reader-progress" data-reading-ui hidden>
+<div id="reader-progress" role="progressbar" aria-label="正文阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="width:0%"></div>
+</div>
+<div class="reader-toolbar" data-component="reader-toolbar" data-reading-ui hidden>
+<div class="reader-font-controls" role="group" aria-label="正文字号">
+<button id="reader-font-down" type="button" aria-label="减小正文字号" aria-controls="reading-body"><span aria-hidden="true">A−</span></button>
+<span id="reader-font-label" role="status" aria-live="polite" aria-atomic="true">18px</span>
+<button id="reader-font-up" type="button" aria-label="增大正文字号" aria-controls="reading-body"><span aria-hidden="true">A+</span></button>
+</div>
+<span class="reader-progress-text" aria-hidden="true">阅读进度 <span id="reader-progress-label">0%</span></span>
+</div>
+<div class="reader-layout" data-component="reader-layout">
+
+<div class="reader-content">
+<div id="reading-body" class="reader-prose" data-component="reader-prose" tabindex="-1" style="scroll-margin-top:var(--reader-scroll-offset,6rem)"><p data-source-block="1" style="white-space:pre-line">一位开发者写出了一个 24,252 字节的操作系统：开机之后不进入桌面，不加载任何系统界面，直接变成一个 AI 聊天机器人。</p><figure data-reading-ui class="reader-cover" data-component="reader-cover"><img src="data:image/jpeg;base64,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yCgiqQZBAEAUQyComQXFygAAKoAiAAAAogAqAAAACIAeoKKgCoCoAAKigAgKgC4ACggACAAIKAogCCgAoiqmAAACgAIAJgAAAAKggCKKAAogCiKIAKCoAAAogCiKAAIQZABcoAqsqIoigAAokKIAAogCmUAXJlAFyZQBcmUAXImQFEAVEyAplAUkAAQAQBQAAAAAAQFUTICoAAAACAIAoAoCAqEAAICgACoqAAAAoAACCqgAHoCAAoAAAAgoCKggoACoKKIoAAgAIACgAACgAgAIAAAAAAKIAogCiKqAACoAogCiKAAoLCCIqsrkRVZXIEmVSVFTIIGVQAyZADJkAMmQAVAFQAAABAAABMgKAAACggBkAAAAAAAAEyigABkAAAAFAAQAFABAAXAEDFQBVEyIACgIoAACACgAAIAAIoKIoICKAAii5ABTKIDQhkTFAFABAA0AFABMAAEURBQAAACAUUAQARQAQAUUQBQBAAFEMg1EjKgqAIKgKomQRRAFEyAqCAogLimUAUQAAABBVQAAAAAAAATIKIoIAqgCUADAAAAACUQUBQRZEUBFFQAAEAAEFFARQAAAARQQABAAAAURUBRFAAEEUFQUVEFQUFEEVAFAUFTIC5EBMURchgBkARUAAAAABQAEDIIoqAKAqAAKIAoAgAKACAAAABkAMgAAAAAAAAKoAiAICygCgHoAqZMgk8VQBUAABVAAAE0BA0UEBRAUMggAACKoAiC5QVRBQEUEAAAAEFAAAABAAAAH/9k=" alt="24,252 字节的操作系统：开机直接变成 AI 聊天机器人" decoding="async" fetchpriority="high"></figure>
+<p data-source-block="2" style="white-space:pre-line">这件事的反常之处在于，我们平时和 AI 对话，模型总是跑在一层完整的操作系统之上——Linux 或者 Windows 在底下管好硬件、内存和一切杂事，上面的程序才转得起来。几乎没人会去问：这一层能不能被省掉？省掉之后，一个系统最小能小到什么程度？</p>
+<p data-source-block="3" style="white-space:pre-line">llm.asm 就是对这个问题的回答。整个系统只有 24,252 字节，底下没有 Linux，也没有 Windows。作者给出的数据是：在虚拟机里，它 74 到 94 毫秒就能完成启动；在 16 个虚拟 CPU 核心上，大约每秒输出 135 个 token。</p>
+<p data-source-block="4" style="white-space:pre-line">它是怎么做到的？答案是一路写到最底层：整个系统完全用汇编语言写成，也就是程序员平时会手写的最低层级的代码。没有现成系统可以依赖，代码自己就是操作系统，开机后直接加载模型、直接进入对话。跑在里面的聊天机器人是 Qwen3-0.6B，阿里巴巴推出的一个小型开源模型。</p>
+<p data-source-block="5" style="white-space:pre-line">不过要看清楚，这 24,252 字节装下了什么、没装下什么。模型并不在这两万多字节之内——Qwen3-0.6B 是一个独立的、约 614MB 的文件，在系统启动之前就被加载进内存。所以这个项目真正做到极致的，是把「系统」这一层压缩到了手写代码的极限，而不是把 AI 本身变小。</p>
+<p data-source-block="6" style="white-space:pre-line">虚拟机里按下启动键，几十毫秒过去，还不够眨一次眼。没有开机动画，没有登录界面，光标直接落在对话框里，一闪一闪，等着第一个问题。</p></div>
+<section class="reader-source" data-component="reader-source" aria-labelledby="reader-source-title">
+<div><h2 id="reader-source-title">在 X 上读原文</h2>
+<p>本文首发于 X · @protonpoker · 2026年12月7日</p></div>
+<a class="reader-source-link" href="https://x.com/protonpoker/status/2129712712221421610" rel="noopener">打开原文 →</a>
+</section>
+<nav class="reader-pagination" data-component="reader-pagination" aria-label="前后文章"><a class="reader-prev" rel="prev" href="/posts/1073.html"><span class="lab">← 上一篇</span><span class="ttl">TPU 与 Trainium 登上 InferenceX：每美元性能高出 1.5 到 2.5 倍</span></a><a class="reader-next next" rel="next" href="/posts/1076.html"><span class="lab">下一篇 →</span><span class="ttl">GitHub 上 600 多个现成 agent：先从 claude-quickstarts 入手</span></a></nav>
+<section class="reader-related" data-component="reader-related" aria-labelledby="reader-related-title"><h2 id="reader-related-title">相关文章</h2><ul><li><a href="/posts/1093.html">154 个点位、36 个州：2.45 万亿美元的美国复兴地图</a><span>2026年12月7日</span></li><li><a href="/posts/1076.html">GitHub 上 600 多个现成 agent：先从 claude-quickstarts 入手</a><span>2026年12月7日</span></li><li><a href="/posts/1072.html">Bloomberg 顺着 1400 万美元贷款，把 Nvidia 芯片追到了上海</a><span>2026年12月6日</span></li></ul></section>
+<a class="reader-top-link" href="#reader-top">返回顶部 ↑</a>
+</div>
+</div>
+</article>
+</main>
+
+<div class="shell">
+  <footer class="site-footer" data-component="EditorialFooter">
+    <div class="footer-main">
+      <a class="footer-brand" href="/" aria-label="VFVW · 前沿 X 文首页">VFVW<span class="brand-period">.</span></a>
+      <p class="footer-motto">长期思考，逆向判断，持续复利。</p>
+      <div class="footer-links">
+        <a href="/#archive">文章归档</a>
+        <a href="https://x.com/protonpoker" target="_blank" rel="noopener noreferrer">在 X 上关注 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-up-right"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-fineprint"><span>© VFVW · 前沿 X 文</span><span>文 / Scott · <a href="https://x.com/protonpoker" rel="noopener noreferrer">@protonpoker</a> · 长文同步自 X</span></div>
+  </footer>
+</div>
+<script src="/assets/app.js" defer></script>
+</body></html>
